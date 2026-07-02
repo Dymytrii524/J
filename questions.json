@@ -1,0 +1,136 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "text": "Для чего можно использовать JavaScript?",
+      "options": [
+        "Для создания самостоятельной исполняемой программы",
+        "Для обработки событий на web-странице",
+        "Для добавления динамики и 'интеллекта' в web-страницу",
+        "все варианты верны"
+      ],
+      "correct": [3]
+    },
+    {
+      "id": 2,
+      "text": "Какой тег используется для подключения JavaScript к странице?",
+      "options": [
+        "<js>",
+        "<scripting>",
+        "<script>",
+        "<javascript>"
+      ],
+      "correct": [2]
+    },
+    {
+      "id": 3,
+      "text": "Что такое jQuery?",
+      "options": [
+        "Язык программирования",
+        "Библиотека JavaScript",
+        "Веб-сервер",
+        "База данных"
+      ],
+      "correct": [1]
+    },
+    {
+      "id": 4,
+      "text": "Что означает аббревиатура AJAX?",
+      "options": [
+        "Automatic JavaScript And XML",
+        "Advanced JavaScript And XHTML",
+        "Asynchronous JavaScript And XML",
+        "Asynchronous Java And XHTML"
+      ],
+      "correct": [2]
+    },
+    {
+      "id": 5,
+      "text": "Какой метод jQuery выполняет AJAX GET-запрос?",
+      "options": [
+        "$.send()",
+        "$.request()",
+        "$.fetch()",
+        "$.get()"
+      ],
+      "correct": [3]
+    },
+    {
+      "id": 6,
+      "text": "Как выбрать элемент по ID в jQuery?",
+      "options": [
+        "$('.myId')",
+        "$('#myId')",
+        "$('myId')",
+        "$('*myId')"
+      ],
+      "correct": [1]
+    },
+    {
+      "id": 7,
+      "text": "Что делает функция setTimeout(fn, 1000)?",
+      "options": [
+        "Выполняет fn каждую секунду",
+        "Останавливает скрипт на 1 секунду",
+        "Выполняет fn один раз через 1 секунду",
+        "Удаляет таймер через 1 секунду"
+      ],
+      "correct": [2]
+    },
+    {
+      "id": 8,
+      "text": "Какой HTTP-метод используется для получения данных с сервера?",
+      "options": [
+        "POST",
+        "PUT",
+        "DELETE",
+        "GET"
+      ],
+      "correct": [3]
+    },
+    {
+      "id": 9,
+      "text": "Что такое JSON?",
+      "options": [
+        "Язык программирования",
+        "Текстовый формат обмена данными",
+        "Тип базы данных",
+        "Протокол передачи данных"
+      ],
+      "correct": [1]
+    },
+    {
+      "id": 10,
+      "text": "Какой веб-сервер используется в данном задании?",
+      "options": [
+        "Nginx",
+        "IIS",
+        "Apache",
+        "Node.js"
+      ],
+      "correct": [2]
+    },
+    {
+      "id": 11,
+      "text": "Что такое DOM?",
+      "options": [
+        "Database Object Model",
+        "Dynamic Object Map",
+        "Document Object Model",
+        "Data Output Model"
+      ],
+      "correct": [2]
+    },
+    {
+      "id": 12,
+      "text": "Какой метод jQuery выполняется после полной загрузки DOM?",
+      "options": [
+        "$(document).load()",
+        "$(document).ready()",
+        "$(document).start()",
+        "$(document).init()"
+      ],
+      "correct": [1]
+    }
+  ]
+}
